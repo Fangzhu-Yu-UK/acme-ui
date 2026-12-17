@@ -1,0 +1,6 @@
+.acme-Icon {
+  width: var(--acme-icon-size, 18px);
+  height: var(--acme-icon-size, 18px);
+  display: block;
+  flex: none;
+}

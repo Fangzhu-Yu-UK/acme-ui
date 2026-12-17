@@ -1,0 +1,161 @@
+@import "../../styles/base.css";
+
+.acme-DatePicker {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 248px;
+  color: var(--acme-text);
+  font-family: var(--acme-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+.acme-DatePicker-label {
+  color: var(--acme-heading);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.acme-DatePicker-control {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 32px;
+  padding-inline-start: 12px;
+  border: 1px solid var(--acme-border);
+  border-radius: var(--acme-radius-control);
+  background: var(--acme-white);
+}
+
+.acme-DatePicker-control:focus-within {
+  border-color: var(--acme-accent);
+  outline: 2px solid var(--acme-focus);
+  outline-offset: 1px;
+}
+
+.acme-DatePicker-input {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--acme-text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+}
+
+.acme-DatePicker-input::placeholder {
+  color: var(--acme-text-placeholder);
+}
+
+.acme-DatePicker-input:disabled {
+  color: var(--acme-disabled-text);
+}
+
+.acme-DatePicker-trigger.acme-Button {
+  background: transparent;
+  color: var(--acme-text);
+}
+
+.acme-DatePicker-trigger.acme-Button:hover:not(:disabled) {
+  background: var(--acme-gray-100);
+}
+
+.acme-DatePicker-popover {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 280px;
+  padding: 12px;
+  border-radius: var(--acme-radius-control);
+  background: var(--acme-white);
+  box-shadow: var(--acme-shadow);
+}
+
+.acme-DatePicker-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.acme-DatePicker-month {
+  color: var(--acme-heading);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.acme-DatePicker-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.acme-DatePicker-weekday {
+  padding: 4px 0;
+  color: var(--acme-text-subdued);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.acme-DatePicker-day {
+  appearance: none;
+  box-sizing: border-box;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: var(--acme-radius-pill);
+  background: transparent;
+  color: var(--acme-text);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.acme-DatePicker-day:hover {
+  background: var(--acme-gray-100);
+}
+
+.acme-DatePicker-day:focus-visible {
+  outline: 2px solid var(--acme-focus);
+  outline-offset: 1px;
+}
+
+.acme-DatePicker-day--outside {
+  color: var(--acme-text-subdued);
+}
+
+.acme-DatePicker-day--today {
+  border-color: var(--acme-accent);
+}
+
+.acme-DatePicker-day--selected,
+.acme-DatePicker-day--selected:hover {
+  border-color: transparent;
+  background: var(--acme-accent);
+  color: var(--acme-white);
+  font-weight: 700;
+}
+
+.acme-DatePicker-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.acme-DatePicker--disabled {
+  opacity: 1;
+}

@@ -1,0 +1,115 @@
+@import "../../styles/base.css";
+@import "../../icons/icons.css";
+
+.acme-Button {
+  --acme-icon-size: 18px;
+  appearance: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  border: 2px solid transparent;
+  border-radius: var(--acme-radius-pill);
+  background: transparent;
+  color: var(--acme-text);
+  font-family: var(--acme-font);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background-color 130ms ease, color 130ms ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.acme-Button--s {
+  --acme-icon-size: 14px;
+  min-block-size: 24px;
+  padding-inline: 10px;
+  font-size: 12px;
+}
+
+.acme-Button--m {
+  --acme-icon-size: 18px;
+  min-block-size: 32px;
+  padding-inline: 14px;
+  font-size: 14px;
+}
+
+.acme-Button--l {
+  --acme-icon-size: 20px;
+  min-block-size: 40px;
+  padding-inline: 18px;
+  font-size: 16px;
+}
+
+.acme-Button--iconOnly {
+  padding-inline: 0;
+  aspect-ratio: 1;
+}
+
+.acme-Button--iconOnly.acme-Button--s {
+  inline-size: 24px;
+}
+
+.acme-Button--iconOnly.acme-Button--m {
+  inline-size: 32px;
+}
+
+.acme-Button--iconOnly.acme-Button--l {
+  inline-size: 40px;
+}
+
+.acme-Button:focus-visible {
+  outline: 2px solid var(--acme-focus);
+  outline-offset: 2px;
+}
+
+.acme-Button:disabled {
+  background: var(--acme-disabled-bg);
+  color: var(--acme-disabled-text);
+  cursor: not-allowed;
+}
+
+.acme-Button--accent {
+  background: var(--acme-accent);
+  color: var(--acme-white);
+}
+
+.acme-Button--accent:hover:not(:disabled) {
+  background: var(--acme-accent-hover);
+}
+
+.acme-Button--accent:active:not(:disabled) {
+  background: var(--acme-accent-down);
+}
+
+.acme-Button--primary {
+  background: var(--acme-neutral);
+  color: var(--acme-white);
+}
+
+.acme-Button--primary:hover:not(:disabled) {
+  background: var(--acme-neutral-hover);
+}
+
+.acme-Button--secondary {
+  background: var(--acme-gray-100);
+  color: var(--acme-text);
+}
+
+.acme-Button--secondary:hover:not(:disabled) {
+  background: var(--acme-gray-200);
+}
+
+.acme-Button--negative {
+  background: var(--acme-negative);
+  color: var(--acme-white);
+}
+
+.acme-Button--negative:hover:not(:disabled) {
+  background: var(--acme-negative-hover);
+}

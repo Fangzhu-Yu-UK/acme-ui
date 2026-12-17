@@ -1,0 +1,29 @@
+:root {
+  --acme-font: "Source Sans 3", "Source Sans Pro", "Segoe UI", sans-serif;
+  --acme-white: #ffffff;
+  --acme-text: #292929;
+  --acme-heading: #131313;
+  --acme-text-subdued: #505050;
+  --acme-text-placeholder: #595959;
+  --acme-border: #8f8f8f;
+  --acme-gray-50: #f8f8f8;
+  --acme-gray-100: #e9e9e9;
+  --acme-gray-200: #e1e1e1;
+  --acme-gray-300: #dadada;
+  --acme-accent: #3b63fb;
+  --acme-accent-hover: #274dea;
+  --acme-accent-down: #1d3ecf;
+  --acme-neutral: #292929;
+  --acme-neutral-hover: #131313;
+  --acme-negative: #d73220;
+  --acme-negative-hover: #b72818;
+  --acme-disabled-bg: #e9e9e9;
+  --acme-disabled-text: #595959;
+  --acme-focus: #3b63fb;
+  --acme-radius-control: 8px;
+  --acme-radius-dialog: 16px;
+  --acme-radius-pill: 999px;
+  --acme-shadow: 0 2px 8px rgba(0, 0, 0, 0.12), 0 8px 28px rgba(0, 0, 0, 0.16);
+  --acme-underlay: rgba(19, 19, 19, 0.45);
+  color-scheme: light;
+}
