@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { CloseIcon } from '../../icons/Icons';
-import { useLocale, useMessages } from '../../i18n/LocaleProvider';
+import { useLocale } from '../../i18n/LocaleProvider';
 import type { Locale } from '../../i18n/messages';
 import { Button } from '../Button/Button';
 import './Dialog.css';
@@ -24,7 +24,6 @@ function getFocusable(root: HTMLElement): HTMLElement[] {
 }
 
 export function Dialog({ title, children, isOpen, onClose, locale, footer }: DialogProps) {
-  const messages = useMessages(locale);
   const activeLocale = useLocale(locale);
   const titleId = useId();
   const bodyId = useId();
@@ -107,14 +106,9 @@ export function Dialog({ title, children, isOpen, onClose, locale, footer }: Dia
           <h2 id={titleId} className="acme-Dialog-title">
             {title}
           </h2>
-          <Button
-            iconOnly
-            variant="secondary"
-            className="acme-Dialog-close"
-            aria-label={messages.dialog.close}
-            onClick={onClose}
-          >
+          <Button variant="secondary" className="acme-Dialog-close" onClick={onClose}>
             <CloseIcon />
+            Close
           </Button>
         </div>
         <div id={bodyId} className="acme-Dialog-body">
