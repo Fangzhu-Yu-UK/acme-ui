@@ -111,6 +111,7 @@ export function Dialog({ title, children, isOpen, onClose, locale, footer }: Dia
             iconOnly
             variant="secondary"
             className="acme-Dialog-close"
+            aria-label={messages.dialog.close}
             onClick={onClose}
           >
             <CloseIcon />
