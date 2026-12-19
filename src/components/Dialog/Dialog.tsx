@@ -109,6 +109,7 @@ export function Dialog({ title, children, isOpen, onClose, locale, footer }: Dia
           </h2>
           <Button
             iconOnly
+            aria-label="Close"
             variant="secondary"
             className="acme-Dialog-close"
             onClick={onClose}
