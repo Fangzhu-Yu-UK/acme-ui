@@ -1,0 +1,10 @@
+{
+  "install": "[ ! -d '/agent/repos/acme-ui' ] || cd '/agent/repos/acme-ui' || exit $?\nnpm ci",
+  "start": "[ ! -d '/agent/repos/acme-ui' ] || cd '/agent/repos/acme-ui' || exit $?\nif (echo >/dev/tcp/127.0.0.1/6006) >/dev/null 2>&1; then\n  exit 0\nfi\nexec npm run storybook -- --ci --host 0.0.0.0 --exact-port",
+  "ports": [
+    {
+      "name": "storybook",
+      "port": 6006
+    }
+  ]
+}
