@@ -32,7 +32,9 @@ describe('Dialog', () => {
     const { messages } = renderDialog(locale);
     expect(screen.getByRole('dialog', { name: messages.stories.dialogTitle })).toBeInTheDocument();
     expect(screen.getByText(messages.stories.dialogBody)).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: messages.dialog.close })).toBeInTheDocument();
+    const closeButton = screen.getByRole('button', { name: messages.dialog.close });
+    expect(closeButton).toBeInTheDocument();
+    expect(closeButton).toHaveTextContent('');
   });
 
   it('closes from the close button', async () => {
